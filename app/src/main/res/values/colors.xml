@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores principales - tonos verdes -->
+    <color name="primary_green">#4CAF50</color>
+    <color name="primary_green_dark">#388E3C</color>
+    <color name="primary_green_light">#81C784</color>
+
+    <!-- Colores para los botones -->
+    <color name="primary_button">#4CAF50</color>
+    <color name="primary_button_pressed">#388E3C</color>
+    <color name="secondary_button">#66BB6A</color>
+    <color name="secondary_button_pressed">#4CAF50</color>
+
+    <!-- Colores para el área de chistes con toque verde -->
+    <color name="joke_card_background">#F1F8E9</color>
+    <color name="joke_card_border">#C8E6C9</color>
+
+    <!-- Colores de texto -->
+    <color name="text_primary">#1B5E20</color>
+    <color name="text_secondary">#4CAF50</color>
+    <color name="text_title">#2E7D32</color>
+    <color name="text_hint">#81C784</color>
+</resources>

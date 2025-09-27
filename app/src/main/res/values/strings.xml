@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">App Chistes Del Día</string>
+
+    <!-- Títulos -->
+    <string name="title_jokes">Chistes Del Día</string>
+    <string name="title_history">Historial de chistes:</string>
+
+    <!-- Filtros -->
+    <string name="filter_category">Categoría:</string>
+    <string name="filter_type">Formato:</string>
+
+    <!-- Categorías de chistes -->
+    <string-array name="joke_categories">
+        <item>Cualquiera</item>
+        <item>Programación</item>
+        <item>Miscelánea</item>
+        <item>Oscuros</item>
+        <item>Sarcasmo</item>
+        <item>Juegos de palabras</item>
+        <item>Navidad</item>
+    </string-array>
+
+    <!-- Tipos de chistes -->
+    <string-array name="joke_types">
+        <item>Cualquiera</item>
+        <item>Texto único</item>
+        <item>Doble parte</item>
+    </string-array>
+
+    <!-- Botones -->
+    <string name="btn_get_joke">Obtener Chiste</string>
+    <string name="btn_share">Compartir</string>
+
+    <!-- Mensajes -->
+    <string name="msg_loading">Cargando chiste…</string>
+    <string name="msg_error_network">¡Ups! No hay conexión a Internet</string>
+    <string name="msg_error_generic">Ha ocurrido un error al cargar el chiste</string>
+    <string name="msg_empty_joke">Pulsa el botón \'Obtener Chiste\' para mostrar un chiste</string>
+
+    <!-- Compartir -->
+    <string name="share_title">Compartir chiste</string>
+    <string name="share_message">¡Mira este chiste que encontré con App Chistes Del Día!\n\n%1$s\n\nCategoría: %2$s</string>
+</resources>
